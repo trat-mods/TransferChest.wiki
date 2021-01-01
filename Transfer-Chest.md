@@ -6,7 +6,7 @@
 
 <h3>Description</h3>    
 
-The *Transfer Chest* has a common inventory to all players. This means that, differently to Ender Chests, each player access the same inventory. Players can interact with the inventory at the same time, allowing for item "teletransportation" among players, any time and in any dimension.           
+The *Transfer Chest* has a common inventory to all players. This means that, differently to Ender Chests, each player accesses the same inventory. Players can interact with the inventory at the same time, allowing for item "teletransportation" among players, any time and in any dimension.           
 Transfer Chests do not interact with hoppers, thus items cannot be autmatically inserted and extracted.
 
 <h3>Serialization</h3>    
